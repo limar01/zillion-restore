@@ -1,10 +1,10 @@
-# ⚠ ALERT — 2026-11-27 13:01:58
+# ⚠ ALERT — 2026-11-29 07:27:32
 
 | Check | State | Detail |
 |---|---|---|
 | TRUSTED | DOWN | url.txt advertises DEAD url https://serving-safe-helped-kings.trycloudflare.com (ping=0) |
-| WORKER | OK | pid 17665 |
-| ADB | OK | 1 transport(s) |
-| REPO | OK | clean, pushed 2 min ago |
+| WORKER | DOWN | worker.py not running |
+| ADB | DOWN | no adb device |
+| REPO | DOWN | no successful push in 2525 min (remote ref stale) |
 
 _Auto-written by push_watch.py. Cleared on recovery._
