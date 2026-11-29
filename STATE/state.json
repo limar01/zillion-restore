@@ -1,15 +1,15 @@
 {
  "schema": "zillion.state/1",
- "taken_at": "2026-11-29 09:34:33",
- "taken_ts": 1795916073.2773926,
+ "taken_at": "2026-11-29 10:02:00",
+ "taken_ts": 1795917720.8974462,
  "lane": "phone",
- "tunnel": "https://cluster-parks-dept-approx.trycloudflare.com",
- "tunnel_source": "url.txt(trusted)",
+ "tunnel": "",
+ "tunnel_source": "none",
  "health": {
   "worker": "21535",
   "worker_alive": true,
   "adb_devices": [
-   "127.0.0.1:33487"
+   "127.0.0.1:35523"
   ],
   "adb_alive": true,
   "key_zr": "OK",
@@ -17,7 +17,7 @@
   "key_shopee": "OK",
   "model": "SM-G975F",
   "android": "16",
-  "uptime": "up 2 hours, 21 minutes",
+  "uptime": "up 2 hours, 48 minutes",
   "adb_count": 1
  },
  "projects": [
@@ -65,6 +65,6 @@
   "source": "/data/data/com.termux/files/home/zillion_pw/CURRENT_HANDOFF.md",
   "explicit": true
  },
- "fingerprint": "a6dd68c2cc7425ee",
+ "fingerprint": "edc0f3752fb96d4f",
  "redacted": true
 }
