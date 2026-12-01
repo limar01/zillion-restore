@@ -1,10 +1,10 @@
-# ⚠ ALERT — 2026-12-01 10:18:17
+# ⚠ ALERT — 2026-12-01 10:20:56
 
 | Check | State | Detail |
 |---|---|---|
 | TRUSTED | DOWN | url.txt advertises DEAD url https://buyers-prevent-immediately-changed.trycloudflare.com (ping=0) |
-| WORKER | DOWN | worker.py not running |
+| WORKER | OK | pid 23387 |
 | ADB | DOWN | no adb device |
-| REPO | WARN | 1 commit(s) unpushed |
+| REPO | OK | clean, pushed 0 min ago |
 
 _Auto-written by push_watch.py. Cleared on recovery._
