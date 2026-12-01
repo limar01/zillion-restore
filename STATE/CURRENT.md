@@ -4,13 +4,13 @@
 > Read this FIRST on restore (see READ MAP), then continue the last task. Snapshot is scrubbed: no keys, no passphrase.
 > **Redacted for the public repo:** LAN addresses and commit subjects removed.
 
-**Snapshot:** 2026-12-02 02:21:02 · **lane:** phone · **host:** SM-G975F / Android 16 · **uptime:** up 3 minutes
+**Snapshot:** 2026-12-02 03:26:00 · **lane:** phone · **host:** SM-G975F / Android 16 · **uptime:** up 1 hour, 8 minutes
 
 ## Component state
 | Component | State |
 |---|---|
-| Tunnel | DOWN — `-` (via none) |
-| Bridge Worker | DOWN (pid -) |
+| Tunnel | LIVE — `https://painted-senate-foundations-nokia.trycloudflare.com` (via url.txt(trusted)) |
+| Bridge Worker | LIVE (pid 18029) |
 | adb | DOWN — no devices (0 transport(s)) |
 | Deploy keys | zr=OK · ta=OK · shopee=OK |
 
