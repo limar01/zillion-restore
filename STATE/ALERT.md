@@ -1,10 +1,10 @@
-# ⚠ ALERT — 2026-12-02 02:23:48
+# ⚠ ALERT — 2026-12-02 03:26:15
 
 | Check | State | Detail |
 |---|---|---|
-| TRUSTED | OK | url.txt -> https://painted-senate-foundations-nokia.trycloudflare.com (live, via api) |
+| TRUSTED | OK | url.txt -> https://painted-senate-foundations-nokia.trycloudflare.com (live, via api-cached) |
 | WORKER | OK | pid 18029 |
 | ADB | DOWN | no adb device |
-| REPO | OK | clean, pushed 2 min ago |
+| REPO | DOWN | no successful push in 62 min (remote ref stale) |
 
 _Auto-written by push_watch.py. Cleared on recovery._
