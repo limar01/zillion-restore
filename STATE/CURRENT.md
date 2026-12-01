@@ -4,13 +4,13 @@
 > Read this FIRST on restore (see READ MAP), then continue the last task. Snapshot is scrubbed: no keys, no passphrase.
 > **Redacted for the public repo:** LAN addresses and commit subjects removed.
 
-**Snapshot:** 2026-12-01 11:15:46 · **lane:** phone · **host:** SM-G975F / Android 16 · **uptime:** up 1 hour, 1 minute
+**Snapshot:** 2026-12-02 02:21:02 · **lane:** phone · **host:** SM-G975F / Android 16 · **uptime:** up 3 minutes
 
 ## Component state
 | Component | State |
 |---|---|
-| Tunnel | LIVE — `https://dressed-awesome-terminals-device.trycloudflare.com` (via url.txt(trusted)) |
-| Bridge Worker | LIVE (pid 23387) |
+| Tunnel | DOWN — `-` (via none) |
+| Bridge Worker | DOWN (pid -) |
 | adb | DOWN — no devices (0 transport(s)) |
 | Deploy keys | zr=OK · ta=OK · shopee=OK |
 
