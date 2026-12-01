@@ -1,10 +1,10 @@
-# ⚠ ALERT — 2026-12-01 11:16:02
+# ⚠ ALERT — 2026-12-01 11:18:32
 
 | Check | State | Detail |
 |---|---|---|
-| TRUSTED | DOWN | url.txt advertises DEAD url https://dressed-awesome-terminals-device.trycloudflare.com (ping=0) |
+| TRUSTED | OK | url.txt -> https://dressed-awesome-terminals-device.trycloudflare.com (live, via api-cached) |
 | WORKER | OK | pid 23387 |
 | ADB | DOWN | no adb device |
-| REPO | OK | clean, pushed 7 min ago |
+| REPO | OK | clean, pushed 2 min ago |
 
 _Auto-written by push_watch.py. Cleared on recovery._
