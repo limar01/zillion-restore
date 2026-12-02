@@ -1,10 +1,10 @@
-# ⚠ ALERT — 2026-12-02 15:40:35
+# ⚠ ALERT — 2026-12-03 00:47:40
 
 | Check | State | Detail |
 |---|---|---|
-| TRUSTED | DOWN | cannot read url.txt from GitHub (http=0 via api) |
-| WORKER | OK | pid 20510 |
+| TRUSTED | DOWN | url.txt advertises DEAD url https://painted-senate-foundations-nokia.trycloudflare.com (ping=0) |
+| WORKER | DOWN | worker.py not running |
 | ADB | DOWN | no adb device |
-| REPO | OK | clean, pushed 2 min ago |
+| REPO | DOWN | no successful push in 538 min (remote ref stale) |
 
 _Auto-written by push_watch.py. Cleared on recovery._
