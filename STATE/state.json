@@ -1,12 +1,12 @@
 {
  "schema": "zillion.state/1",
- "taken_at": "2026-12-02 07:42:17",
- "taken_ts": 1796168537.1946182,
+ "taken_at": "2026-12-02 15:37:11",
+ "taken_ts": 1796197031.311932,
  "lane": "phone",
- "tunnel": "https://painted-senate-foundations-nokia.trycloudflare.com",
- "tunnel_source": "url.txt(trusted)",
+ "tunnel": "",
+ "tunnel_source": "none",
  "health": {
-  "worker": "18029",
+  "worker": "20510",
   "worker_alive": true,
   "adb_devices": [],
   "adb_alive": false,
@@ -15,7 +15,7 @@
   "key_shopee": "OK",
   "model": "SM-G975F",
   "android": "16",
-  "uptime": "up 5 hours, 24 minutes",
+  "uptime": "up 4 minutes",
   "adb_count": 0
  },
  "projects": [
@@ -63,6 +63,6 @@
   "source": "/data/data/com.termux/files/home/zillion_pw/CURRENT_HANDOFF.md",
   "explicit": true
  },
- "fingerprint": "4fb3127d1dd1a254",
+ "fingerprint": "627d340942cd7d32",
  "redacted": true
 }
