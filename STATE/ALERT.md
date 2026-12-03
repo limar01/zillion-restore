@@ -1,10 +1,10 @@
-# ⚠ ALERT — 2026-12-04 00:07:08
+# ⚠ ALERT — 2026-12-04 00:09:52
 
 | Check | State | Detail |
 |---|---|---|
-| TRUSTED | DOWN | url.txt advertises DEAD url https://yes-theme-gradually-finals.trycloudflare.com (ping=0) |
-| WORKER | DOWN | worker.py not running |
+| TRUSTED | DOWN | url.txt advertises DEAD url https://assignments-bulletin-therapeutic-urls.trycloudflare.com (ping=0) |
+| WORKER | OK | pid 21104 |
 | ADB | DOWN | no adb device |
-| REPO | DOWN | no successful push in 174 min (remote ref stale) |
+| REPO | OK | clean, pushed 1 min ago |
 
 _Auto-written by push_watch.py. Cleared on recovery._
