@@ -1,10 +1,10 @@
-# ⚠ ALERT — 2026-12-04 00:09:52
+# ⚠ ALERT — 2026-12-04 10:25:15
 
 | Check | State | Detail |
 |---|---|---|
-| TRUSTED | DOWN | url.txt advertises DEAD url https://assignments-bulletin-therapeutic-urls.trycloudflare.com (ping=0) |
-| WORKER | OK | pid 21104 |
+| TRUSTED | DOWN | cannot read url.txt from GitHub (http=0 via api) |
+| WORKER | DOWN | worker.py not running |
 | ADB | DOWN | no adb device |
-| REPO | OK | clean, pushed 1 min ago |
+| REPO | DOWN | no successful push in 581 min (remote ref stale) |
 
 _Auto-written by push_watch.py. Cleared on recovery._
