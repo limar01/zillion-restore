@@ -1,10 +1,10 @@
-# ⚠ ALERT — 2026-12-05 16:42:01
+# ⚠ ALERT — 2026-12-05 16:52:22
 
 | Check | State | Detail |
 |---|---|---|
-| TRUSTED | DOWN | cannot read url.txt from GitHub (http=0 via api) |
+| TRUSTED | DOWN | url.txt advertises DEAD url https://attachment-though-cut-century.trycloudflare.com (ping=0) |
 | WORKER | OK | pid 20996 |
-| ADB | DOWN | no adb device |
-| REPO | OK | clean, pushed 3 min ago |
+| ADB | OK | 1 transport(s) |
+| REPO | WARN | 1 commit(s) unpushed |
 
 _Auto-written by push_watch.py. Cleared on recovery._
