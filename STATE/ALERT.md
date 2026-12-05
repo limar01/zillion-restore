@@ -1,10 +1,10 @@
-# ⚠ ALERT — 2026-12-05 10:03:26
+# ⚠ ALERT — 2026-12-05 10:05:51
 
 | Check | State | Detail |
 |---|---|---|
-| TRUSTED | DOWN | url.txt advertises DEAD url https://following-cultural-kings-sandwich.trycloudflare.com (ping=0) |
-| WORKER | DOWN | worker.py not running |
+| TRUSTED | OK | url.txt -> https://attachment-though-cut-century.trycloudflare.com (live, via api) |
+| WORKER | OK | pid 20996 |
 | ADB | DOWN | no adb device |
-| REPO | DOWN | no successful push in 738 min (remote ref stale) |
+| REPO | OK | clean, pushed 0 min ago |
 
 _Auto-written by push_watch.py. Cleared on recovery._
