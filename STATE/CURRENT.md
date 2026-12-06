@@ -4,14 +4,14 @@
 > Read this FIRST on restore (see READ MAP), then continue the last task. Snapshot is scrubbed: no keys, no passphrase.
 > **Redacted for the public repo:** LAN addresses and commit subjects removed.
 
-**Snapshot:** 2026-12-06 13:11:04 · **lane:** phone · **host:** SM-G975F / Android 16 · **uptime:** up 16 minutes
+**Snapshot:** 2026-12-06 15:04:58 · **lane:** phone · **host:** SM-G975F / Android 16 · **uptime:** up 2 hours, 10 minutes
 
 ## Component state
 | Component | State |
 |---|---|
-| Tunnel | DOWN — `-` (via none) |
-| Bridge Worker | DOWN (pid -) |
-| adb | DOWN — no devices (0 transport(s)) |
+| Tunnel | LIVE — `https://course-step-athletics-how.trycloudflare.com` (via url.txt(trusted)) |
+| Bridge Worker | LIVE (pid 17913) |
+| adb | LIVE — 127.0.0.1:36873 (1 transport(s)) |
 | Deploy keys | zr=OK · ta=OK · shopee=OK |
 
 ## LAST_TASK (what the next agent resumes)

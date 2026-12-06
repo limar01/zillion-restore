@@ -1,22 +1,24 @@
 {
  "schema": "zillion.state/1",
- "taken_at": "2026-12-06 13:11:04",
- "taken_ts": 1796533864.086071,
+ "taken_at": "2026-12-06 15:04:58",
+ "taken_ts": 1796540698.2597363,
  "lane": "phone",
- "tunnel": "",
- "tunnel_source": "none",
+ "tunnel": "https://course-step-athletics-how.trycloudflare.com",
+ "tunnel_source": "url.txt(trusted)",
  "health": {
-  "worker": "",
-  "worker_alive": false,
-  "adb_devices": [],
-  "adb_alive": false,
+  "worker": "17913",
+  "worker_alive": true,
+  "adb_devices": [
+   "127.0.0.1:36873"
+  ],
+  "adb_alive": true,
   "key_zr": "OK",
   "key_ta": "OK",
   "key_shopee": "OK",
   "model": "SM-G975F",
   "android": "16",
-  "uptime": "up 16 minutes",
-  "adb_count": 0
+  "uptime": "up 2 hours, 10 minutes",
+  "adb_count": 1
  },
  "projects": [
   {
@@ -63,6 +65,6 @@
   "source": "/data/data/com.termux/files/home/zillion_pw/CURRENT_HANDOFF.md",
   "explicit": true
  },
- "fingerprint": "3534a5fc97af806e",
+ "fingerprint": "e349ae39607d57bc",
  "redacted": true
 }
