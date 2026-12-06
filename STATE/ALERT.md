@@ -1,10 +1,10 @@
-# ⚠ ALERT — 2026-12-06 19:02:48
+# ⚠ ALERT — 2026-12-07 01:54:56
 
 | Check | State | Detail |
 |---|---|---|
 | TRUSTED | DOWN | url.txt advertises DEAD url https://displaying-soma-holidays-irc.trycloudflare.com (ping=0) |
-| WORKER | OK | pid 18162 |
+| WORKER | DOWN | worker.py not running |
 | ADB | OK | 1 transport(s) |
-| REPO | OK | clean, pushed 2 min ago |
+| REPO | WARN | 1 commit(s) unpushed |
 
 _Auto-written by push_watch.py. Cleared on recovery._
