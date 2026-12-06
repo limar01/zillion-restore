@@ -1,8 +1,8 @@
-# ⚠ ALERT — 2026-12-06 09:23:13
+# ⚠ ALERT — 2026-12-06 09:28:02
 
 | Check | State | Detail |
 |---|---|---|
-| TRUSTED | DOWN | cannot read url.txt from GitHub (http=0 via api) |
+| TRUSTED | OK | url.txt -> https://admission-keeps-collecting-eating.trycloudflare.com (live, via api-cached) |
 | WORKER | OK | pid 18120 |
 | ADB | DOWN | no adb device |
 | REPO | OK | clean, pushed 2 min ago |
