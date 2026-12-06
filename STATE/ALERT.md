@@ -1,10 +1,10 @@
-# ⚠ ALERT — 2026-12-06 18:47:18
+# ⚠ ALERT — 2026-12-06 19:02:48
 
 | Check | State | Detail |
 |---|---|---|
-| TRUSTED | DOWN | cannot read url.txt from GitHub (http=0 via api) |
+| TRUSTED | DOWN | url.txt advertises DEAD url https://displaying-soma-holidays-irc.trycloudflare.com (ping=0) |
 | WORKER | OK | pid 18162 |
-| ADB | DOWN | no adb device |
-| REPO | WARN | 1 commit(s) unpushed |
+| ADB | OK | 1 transport(s) |
+| REPO | OK | clean, pushed 2 min ago |
 
 _Auto-written by push_watch.py. Cleared on recovery._
