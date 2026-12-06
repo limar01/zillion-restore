@@ -1,10 +1,10 @@
-# ⚠ ALERT — 2026-12-07 04:05:02
+# ⚠ ALERT — 2026-12-07 04:13:22
 
 | Check | State | Detail |
 |---|---|---|
-| TRUSTED | DOWN | cannot read url.txt from GitHub (http=0 via api) |
+| TRUSTED | DOWN | url.txt advertises DEAD url https://enlargement-viii-lonely-result.trycloudflare.com (ping=0) |
 | WORKER | OK | pid 26689 |
 | ADB | OK | 1 transport(s) |
-| REPO | WARN | 2 commit(s) unpushed |
+| REPO | OK | clean, pushed 2 min ago |
 
 _Auto-written by push_watch.py. Cleared on recovery._
