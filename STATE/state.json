@@ -1,10 +1,10 @@
 {
  "schema": "zillion.state/1",
- "taken_at": "2026-12-07 22:02:09",
- "taken_ts": 1796652129.3606834,
+ "taken_at": "2026-12-07 22:06:52",
+ "taken_ts": 1796652412.2623706,
  "lane": "phone",
- "tunnel": "",
- "tunnel_source": "none",
+ "tunnel": "https://verified-county-suggestion-belongs.trycloudflare.com",
+ "tunnel_source": "url.txt(trusted)",
  "health": {
   "worker": "19277",
   "worker_alive": true,
@@ -17,7 +17,7 @@
   "key_shopee": "OK",
   "model": "SM-G975F",
   "android": "16",
-  "uptime": "up 4 hours, 7 minutes",
+  "uptime": "up 4 hours, 12 minutes",
   "adb_count": 1
  },
  "projects": [
@@ -65,6 +65,6 @@
   "source": "/data/data/com.termux/files/home/zillion_pw/CURRENT_HANDOFF.md",
   "explicit": true
  },
- "fingerprint": "a355566861223aed",
+ "fingerprint": "bbe9891b631a3b21",
  "redacted": true
 }
