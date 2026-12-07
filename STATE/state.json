@@ -1,10 +1,10 @@
 {
  "schema": "zillion.state/1",
- "taken_at": "2026-12-07 18:36:40",
- "taken_ts": 1796639800.0098667,
+ "taken_at": "2026-12-07 18:45:49",
+ "taken_ts": 1796640349.687921,
  "lane": "phone",
- "tunnel": "https://verified-county-suggestion-belongs.trycloudflare.com",
- "tunnel_source": "url.txt(trusted)",
+ "tunnel": "",
+ "tunnel_source": "none",
  "health": {
   "worker": "19277",
   "worker_alive": true,
@@ -12,12 +12,12 @@
    "127.0.0.1:44205"
   ],
   "adb_alive": true,
-  "key_zr": "OK",
-  "key_ta": "OK",
-  "key_shopee": "OK",
+  "key_zr": "REJECTED",
+  "key_ta": "REJECTED",
+  "key_shopee": "REJECTED",
   "model": "SM-G975F",
   "android": "16",
-  "uptime": "up 42 minutes",
+  "uptime": "up 51 minutes",
   "adb_count": 1
  },
  "projects": [
@@ -65,6 +65,6 @@
   "source": "/data/data/com.termux/files/home/zillion_pw/CURRENT_HANDOFF.md",
   "explicit": true
  },
- "fingerprint": "c7712b221370c6f6",
+ "fingerprint": "63287acd59003e41",
  "redacted": true
 }
