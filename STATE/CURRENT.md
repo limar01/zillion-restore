@@ -4,7 +4,7 @@
 > Read this FIRST on restore (see READ MAP), then continue the last task. Snapshot is scrubbed: no keys, no passphrase.
 > **Redacted for the public repo:** LAN addresses and commit subjects removed.
 
-**Snapshot:** 2026-12-07 17:13:54 · **lane:** phone · **host:** SM-G975F / Android 16 · **uptime:** up 15 hours, 56 minutes
+**Snapshot:** 2026-12-07 17:16:10 · **lane:** phone · **host:** SM-G975F / Android 16 · **uptime:** up 15 hours, 58 minutes
 
 ## Component state
 | Component | State |
