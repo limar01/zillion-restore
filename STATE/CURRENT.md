@@ -4,12 +4,12 @@
 > Read this FIRST on restore (see READ MAP), then continue the last task. Snapshot is scrubbed: no keys, no passphrase.
 > **Redacted for the public repo:** LAN addresses and commit subjects removed.
 
-**Snapshot:** 2026-12-09 01:01:21 · **lane:** phone · **host:** SM-G975F / Android 16 · **uptime:** up 1 hour, 48 minutes
+**Snapshot:** 2026-12-09 01:07:20 · **lane:** phone · **host:** SM-G975F / Android 16 · **uptime:** up 1 hour, 54 minutes
 
 ## Component state
 | Component | State |
 |---|---|
-| Tunnel | LIVE — `https://outsourcing-idea-mission-associate.trycloudflare.com` (via url.txt(trusted)) |
+| Tunnel | DOWN — `-` (via none) |
 | Bridge Worker | LIVE (pid 24776) |
 | adb | LIVE — 127.0.0.1:38763 (1 transport(s)) |
 | Deploy keys | zr=REJECTED · ta=REJECTED · shopee=REJECTED |
