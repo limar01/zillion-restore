@@ -1,10 +1,10 @@
-# ⚠ ALERT — 2026-12-08 19:53:45
+# ⚠ ALERT — 2026-12-08 19:56:12
 
 | Check | State | Detail |
 |---|---|---|
 | TRUSTED | DOWN | url.txt advertises DEAD url https://respectively-venue-cms-impacts.trycloudflare.com (ping=0) |
 | WORKER | OK | pid 17797 |
-| ADB | DOWN | no adb device |
-| REPO | WARN | 1 commit(s) unpushed |
+| ADB | OK | 1 transport(s) |
+| REPO | OK | clean, pushed 2 min ago |
 
 _Auto-written by push_watch.py. Cleared on recovery._
