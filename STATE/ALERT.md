@@ -1,10 +1,10 @@
-# ⚠ ALERT — 2026-12-08 13:08:23
+# ⚠ ALERT — 2026-12-08 13:11:42
 
 | Check | State | Detail |
 |---|---|---|
 | TRUSTED | DOWN | url.txt advertises DEAD url https://shipped-premiere-totally-six.trycloudflare.com (ping=0) |
 | WORKER | OK | pid 22894 |
 | ADB | DOWN | no adb device |
-| REPO | OK | clean, pushed 29 min ago |
+| REPO | WARN | 2 commit(s) unpushed |
 
 _Auto-written by push_watch.py. Cleared on recovery._
