@@ -4,15 +4,15 @@
 > Read this FIRST on restore (see READ MAP), then continue the last task. Snapshot is scrubbed: no keys, no passphrase.
 > **Redacted for the public repo:** LAN addresses and commit subjects removed.
 
-**Snapshot:** 2026-12-08 10:27:08 · **lane:** phone · **host:** SM-G975F / Android 16 · **uptime:** up 5 hours, 55 minutes
+**Snapshot:** 2026-12-08 11:31:55 · **lane:** phone · **host:** SM-G975F / Android 16 · **uptime:** up 6 hours, 59 minutes
 
 ## Component state
 | Component | State |
 |---|---|
-| Tunnel | DOWN — `-` (via none) |
+| Tunnel | LIVE — `https://shipped-premiere-totally-six.trycloudflare.com` (via url.txt(trusted)) |
 | Bridge Worker | LIVE (pid 22894) |
 | adb | LIVE — 127.0.0.1:45669 (1 transport(s)) |
-| Deploy keys | zr=REJECTED · ta=REJECTED · shopee=REJECTED |
+| Deploy keys | zr=OK · ta=OK · shopee=OK |
 
 ## LAST_TASK (what the next agent resumes)
 **- Phone: `/data/data/com.termux/files/home/Projects/workspace/arena-android-client`**
