@@ -1,10 +1,10 @@
-# ⚠ ALERT — 2026-12-09 06:35:02
+# ⚠ ALERT — 2026-12-09 06:37:31
 
 | Check | State | Detail |
 |---|---|---|
-| TRUSTED | DOWN | url.txt advertises DEAD url https://outsourcing-idea-mission-associate.trycloudflare.com (ping=0) |
+| TRUSTED | OK | url.txt -> https://outsourcing-idea-mission-associate.trycloudflare.com (live, via api-cached) |
 | WORKER | OK | pid 24776 |
-| ADB | OK | 1 transport(s) |
-| REPO | OK | clean, pushed 20 min ago |
+| ADB | DOWN | no adb device |
+| REPO | OK | clean, pushed 2 min ago |
 
 _Auto-written by push_watch.py. Cleared on recovery._
