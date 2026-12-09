@@ -1,10 +1,10 @@
-# ⚠ ALERT — 2026-12-09 19:19:14
+# ⚠ ALERT — 2026-12-09 19:21:45
 
 | Check | State | Detail |
 |---|---|---|
-| TRUSTED | DOWN | cannot read url.txt from GitHub (http=0 via api) |
-| WORKER | DOWN | worker.py not running |
-| ADB | DOWN | no adb device |
-| REPO | WARN | 1 commit(s) unpushed |
+| TRUSTED | DOWN | url.txt advertises DEAD url https://twins-experiencing-qualified-simulation.trycloudflare.com (ping=0) |
+| WORKER | OK | pid 17952 |
+| ADB | OK | 1 transport(s) |
+| REPO | OK | clean, pushed 1 min ago |
 
 _Auto-written by push_watch.py. Cleared on recovery._
