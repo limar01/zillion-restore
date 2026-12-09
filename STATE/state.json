@@ -1,7 +1,7 @@
 {
  "schema": "zillion.state/1",
- "taken_at": "2026-12-09 19:23:50",
- "taken_ts": 1796815430.020503,
+ "taken_at": "2026-12-09 19:26:04",
+ "taken_ts": 1796815564.736894,
  "lane": "phone",
  "tunnel": "",
  "tunnel_source": "none",
@@ -17,7 +17,7 @@
   "key_shopee": "OK",
   "model": "SM-G975F",
   "android": "16",
-  "uptime": "up 10 minutes",
+  "uptime": "up 13 minutes",
   "adb_count": 1
  },
  "projects": [
