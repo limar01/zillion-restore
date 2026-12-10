@@ -1,10 +1,10 @@
 {
  "schema": "zillion.state/1",
- "taken_at": "2026-12-10 17:22:56",
- "taken_ts": 1796894576.7257776,
+ "taken_at": "2026-12-10 17:25:50",
+ "taken_ts": 1796894750.8519275,
  "lane": "phone",
- "tunnel": "",
- "tunnel_source": "none",
+ "tunnel": "https://excel-aviation-staff-initiative.trycloudflare.com",
+ "tunnel_source": "url.txt(trusted)",
  "health": {
   "worker": "20639",
   "worker_alive": true,
@@ -15,7 +15,7 @@
   "key_shopee": "OK",
   "model": "SM-G975F",
   "android": "16",
-  "uptime": "up 3 hours, 25 minutes",
+  "uptime": "up 3 hours, 28 minutes",
   "adb_count": 0
  },
  "projects": [
@@ -63,6 +63,6 @@
   "source": "/data/data/com.termux/files/home/zillion_pw/CURRENT_HANDOFF.md",
   "explicit": true
  },
- "fingerprint": "627d340942cd7d32",
+ "fingerprint": "2447effbcfc30051",
  "redacted": true
 }
