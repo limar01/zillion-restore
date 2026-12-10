@@ -1,10 +1,10 @@
-# ⚠ ALERT — 2026-12-10 16:23:48
+# ⚠ ALERT — 2026-12-10 16:28:08
 
 | Check | State | Detail |
 |---|---|---|
-| TRUSTED | DOWN | cannot read url.txt from GitHub (http=0 via api) |
+| TRUSTED | DOWN | url.txt advertises DEAD url https://excel-aviation-staff-initiative.trycloudflare.com (ping=0) |
 | WORKER | OK | pid 20639 |
 | ADB | OK | 1 transport(s) |
-| REPO | WARN | 1 commit(s) unpushed |
+| REPO | OK | clean, pushed 2 min ago |
 
 _Auto-written by push_watch.py. Cleared on recovery._
