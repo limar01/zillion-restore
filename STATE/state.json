@@ -1,7 +1,7 @@
 {
  "schema": "zillion.state/1",
- "taken_at": "2026-12-10 16:22:45",
- "taken_ts": 1796890965.6750727,
+ "taken_at": "2026-12-10 16:27:05",
+ "taken_ts": 1796891225.7230592,
  "lane": "phone",
  "tunnel": "",
  "tunnel_source": "none",
@@ -12,12 +12,12 @@
    "127.0.0.1:43247"
   ],
   "adb_alive": true,
-  "key_zr": "OK",
+  "key_zr": "REJECTED",
   "key_ta": "REJECTED",
-  "key_shopee": "REJECTED",
+  "key_shopee": "OK",
   "model": "SM-G975F",
   "android": "16",
-  "uptime": "up 2 hours, 25 minutes",
+  "uptime": "up 2 hours, 29 minutes",
   "adb_count": 1
  },
  "projects": [
@@ -65,6 +65,6 @@
   "source": "/data/data/com.termux/files/home/zillion_pw/CURRENT_HANDOFF.md",
   "explicit": true
  },
- "fingerprint": "ab1c61b4db437e26",
+ "fingerprint": "015a8e49bbeef971",
  "redacted": true
 }
