@@ -1,8 +1,8 @@
-# ⚠ ALERT — 2026-12-10 17:23:19
+# ⚠ ALERT — 2026-12-10 17:28:35
 
 | Check | State | Detail |
 |---|---|---|
-| TRUSTED | DOWN | url.txt advertises DEAD url https://excel-aviation-staff-initiative.trycloudflare.com (ping=0) |
+| TRUSTED | OK | url.txt -> https://excel-aviation-staff-initiative.trycloudflare.com (live, via api-cached) |
 | WORKER | OK | pid 20639 |
 | ADB | DOWN | no adb device |
 | REPO | OK | clean, pushed 2 min ago |
