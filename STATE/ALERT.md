@@ -1,10 +1,10 @@
-# ⚠ ALERT — 2026-12-10 17:28:35
+# ⚠ ALERT — 2026-12-11 15:12:37
 
 | Check | State | Detail |
 |---|---|---|
-| TRUSTED | OK | url.txt -> https://excel-aviation-staff-initiative.trycloudflare.com (live, via api-cached) |
-| WORKER | OK | pid 20639 |
-| ADB | DOWN | no adb device |
-| REPO | OK | clean, pushed 2 min ago |
+| TRUSTED | DOWN | url.txt advertises DEAD url https://excel-aviation-staff-initiative.trycloudflare.com (ping=0) |
+| WORKER | DOWN | worker.py not running |
+| ADB | OK | 1 transport(s) |
+| REPO | DOWN | no successful push in 1303 min (remote ref stale) |
 
 _Auto-written by push_watch.py. Cleared on recovery._
