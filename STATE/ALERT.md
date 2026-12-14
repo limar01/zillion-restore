@@ -1,10 +1,10 @@
-# ⚠ ALERT — 2026-12-15 07:51:38
+# ⚠ ALERT — 2026-12-15 07:54:10
 
 | Check | State | Detail |
 |---|---|---|
-| TRUSTED | DOWN | cannot read url.txt from GitHub (http=0 via api) |
+| TRUSTED | DOWN | url.txt advertises DEAD url https://blades-similarly-paint-namespace.trycloudflare.com (ping=0) |
 | WORKER | OK | pid 17799 |
 | ADB | DOWN | no adb device |
-| REPO | WARN | 1 commit(s) unpushed |
+| REPO | OK | clean, pushed 2 min ago |
 
 _Auto-written by push_watch.py. Cleared on recovery._
