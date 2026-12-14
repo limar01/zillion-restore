@@ -4,13 +4,13 @@
 > Read this FIRST on restore (see READ MAP), then continue the last task. Snapshot is scrubbed: no keys, no passphrase.
 > **Redacted for the public repo:** LAN addresses and commit subjects removed.
 
-**Snapshot:** 2026-12-15 00:20:03 · **lane:** phone · **host:** SM-G975F / Android 16 · **uptime:** up 2 minutes
+**Snapshot:** 2026-12-15 00:57:04 · **lane:** phone · **host:** SM-G975F / Android 16 · **uptime:** up 39 minutes
 
 ## Component state
 | Component | State |
 |---|---|
-| Tunnel | DOWN — `-` (via none) |
-| Bridge Worker | DOWN (pid -) |
+| Tunnel | LIVE — `https://blades-similarly-paint-namespace.trycloudflare.com` (via url.txt(trusted)) |
+| Bridge Worker | LIVE (pid 17799) |
 | adb | DOWN — no devices (0 transport(s)) |
 | Deploy keys | zr=OK · ta=OK · shopee=OK |
 
