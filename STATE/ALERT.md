@@ -1,10 +1,10 @@
-# ⚠ ALERT — 2026-12-12 17:33:46
+# ⚠ ALERT — 2026-12-15 00:20:27
 
 | Check | State | Detail |
 |---|---|---|
-| TRUSTED | DOWN | url.txt advertises DEAD url https://ear-indication-generates-processors.trycloudflare.com (ping=0) |
-| WORKER | OK | pid 24735 |
+| TRUSTED | DOWN | cannot read url.txt from GitHub (http=0 via api) |
+| WORKER | DOWN | worker.py not running |
 | ADB | DOWN | no adb device |
-| REPO | OK | clean, pushed 2 min ago |
+| REPO | DOWN | no successful push in 3119 min (remote ref stale) |
 
 _Auto-written by push_watch.py. Cleared on recovery._
