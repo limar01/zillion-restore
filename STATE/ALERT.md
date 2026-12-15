@@ -1,10 +1,10 @@
-# ⚠ ALERT — 2026-12-15 13:03:49
+# ⚠ ALERT — 2026-12-15 13:11:12
 
 | Check | State | Detail |
 |---|---|---|
-| TRUSTED | DOWN | url.txt advertises DEAD url https://blades-similarly-paint-namespace.trycloudflare.com (ping=0) |
+| TRUSTED | OK | url.txt -> https://andrews-beauty-campbell-riding.trycloudflare.com (live, via api) |
 | WORKER | OK | pid 23746 |
 | ADB | DOWN | no adb device |
-| REPO | OK | clean, pushed 2 min ago |
+| REPO | OK | clean, pushed 0 min ago |
 
 _Auto-written by push_watch.py. Cleared on recovery._
