@@ -1,10 +1,10 @@
-# ⚠ ALERT — 2026-12-15 12:54:20
+# ⚠ ALERT — 2026-12-15 12:57:07
 
 | Check | State | Detail |
 |---|---|---|
 | TRUSTED | DOWN | url.txt advertises DEAD url https://blades-similarly-paint-namespace.trycloudflare.com (ping=0) |
-| WORKER | DOWN | worker.py not running |
+| WORKER | OK | pid 23746 |
 | ADB | DOWN | no adb device |
-| REPO | DOWN | no successful push in 97 min (remote ref stale) |
+| REPO | OK | clean, pushed 2 min ago |
 
 _Auto-written by push_watch.py. Cleared on recovery._
