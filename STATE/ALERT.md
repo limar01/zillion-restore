@@ -1,10 +1,10 @@
-# ⚠ ALERT — 2026-12-15 14:48:20
+# ⚠ ALERT — 2026-12-15 14:54:28
 
 | Check | State | Detail |
 |---|---|---|
-| TRUSTED | DOWN | cannot read url.txt from GitHub (http=0 via api) |
+| TRUSTED | DOWN | url.txt advertises DEAD url https://andrews-beauty-campbell-riding.trycloudflare.com (ping=0) |
 | WORKER | OK | pid 23746 |
 | ADB | DOWN | no adb device |
-| REPO | WARN | 1 commit(s) unpushed |
+| REPO | OK | clean, pushed 2 min ago |
 
 _Auto-written by push_watch.py. Cleared on recovery._
