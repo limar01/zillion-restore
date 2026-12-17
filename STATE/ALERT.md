@@ -1,10 +1,10 @@
-# ⚠ ALERT — 2026-12-17 10:14:48
+# ⚠ ALERT — 2026-12-17 10:17:49
 
 | Check | State | Detail |
 |---|---|---|
-| TRUSTED | DOWN | url.txt advertises DEAD url https://andrews-beauty-campbell-riding.trycloudflare.com (ping=0) |
-| WORKER | DOWN | worker.py not running |
-| ADB | DOWN | no adb device |
-| REPO | DOWN | no successful push in 846 min (remote ref stale) |
+| TRUSTED | DOWN | url.txt advertises DEAD url https://order-history-naturally-earthquake.trycloudflare.com (ping=0) |
+| WORKER | OK | pid 24361 |
+| ADB | OK | 1 transport(s) |
+| REPO | OK | clean, pushed 2 min ago |
 
 _Auto-written by push_watch.py. Cleared on recovery._
