@@ -1,10 +1,10 @@
-# ⚠ ALERT — 2026-12-17 23:25:21
+# ⚠ ALERT — 2026-12-18 17:34:02
 
 | Check | State | Detail |
 |---|---|---|
-| TRUSTED | DOWN | url.txt advertises DEAD url https://order-history-naturally-earthquake.trycloudflare.com (ping=0) |
-| WORKER | OK | pid 20149 |
+| TRUSTED | DOWN | cannot read url.txt from GitHub (http=0 via api) |
+| WORKER | DOWN | worker.py not running |
 | ADB | DOWN | no adb device |
-| REPO | OK | clean, pushed 2 min ago |
+| REPO | DOWN | no successful push in 1083 min (remote ref stale) |
 
 _Auto-written by push_watch.py. Cleared on recovery._
