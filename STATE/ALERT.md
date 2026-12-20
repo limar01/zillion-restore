@@ -1,10 +1,10 @@
-# ⚠ ALERT — 2026-12-20 12:25:18
+# ⚠ ALERT — 2026-12-20 12:28:25
 
 | Check | State | Detail |
 |---|---|---|
-| TRUSTED | DOWN | url.txt advertises DEAD url https://rebel-points-bye-pumps.trycloudflare.com (ping=0) |
-| WORKER | DOWN | worker.py not running |
+| TRUSTED | OK | url.txt -> https://ought-perfectly-bureau-cir.trycloudflare.com (live, via api) |
+| WORKER | OK | pid 19654 |
 | ADB | DOWN | no adb device |
-| REPO | DOWN | no successful push in 671 min (remote ref stale) |
+| REPO | OK | clean, pushed 2 min ago |
 
 _Auto-written by push_watch.py. Cleared on recovery._
