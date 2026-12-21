@@ -1,10 +1,10 @@
-# ⚠ ALERT — 2026-12-21 17:49:31
+# ⚠ ALERT — 2026-12-22 05:17:20
 
 | Check | State | Detail |
 |---|---|---|
-| TRUSTED | OK | url.txt -> https://geo-generator-springfield-organizations.trycloudflare.com (live, via api) |
-| WORKER | OK | pid 1583 |
+| TRUSTED | DOWN | url.txt advertises DEAD url https://geo-generator-springfield-organizations.trycloudflare.com (ping=0) |
+| WORKER | DOWN | worker.py not running |
 | ADB | DOWN | no adb device |
-| REPO | OK | clean, pushed 2 min ago |
+| REPO | WARN | 1 commit(s) unpushed |
 
 _Auto-written by push_watch.py. Cleared on recovery._
