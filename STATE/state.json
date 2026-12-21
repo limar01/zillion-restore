@@ -1,21 +1,21 @@
 {
  "schema": "zillion.state/1",
- "taken_at": "2026-12-21 18:05:01",
- "taken_ts": 1797847501.4257212,
+ "taken_at": "2026-12-22 05:16:22",
+ "taken_ts": 1797887782.5227585,
  "lane": "phone",
- "tunnel": "https://geo-generator-springfield-organizations.trycloudflare.com",
- "tunnel_source": "url.txt(trusted)",
+ "tunnel": "",
+ "tunnel_source": "none",
  "health": {
-  "worker": "1583",
+  "worker": "19152",
   "worker_alive": true,
   "adb_devices": [],
   "adb_alive": false,
-  "key_zr": "REJECTED",
-  "key_ta": "REJECTED",
-  "key_shopee": "REJECTED",
+  "key_zr": "OK",
+  "key_ta": "OK",
+  "key_shopee": "OK",
   "model": "SM-G975F",
   "android": "16",
-  "uptime": "up 34 minutes",
+  "uptime": "up 4 minutes",
   "adb_count": 0
  },
  "projects": [
@@ -63,6 +63,6 @@
   "source": "/data/data/com.termux/files/home/zillion_pw/CURRENT_HANDOFF.md",
   "explicit": true
  },
- "fingerprint": "dd835b30975f00b6",
+ "fingerprint": "627d340942cd7d32",
  "redacted": true
 }
