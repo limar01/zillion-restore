@@ -1,10 +1,10 @@
-# ⚠ ALERT — 2026-12-23 12:00:43
+# ⚠ ALERT — 2026-12-23 12:04:07
 
 | Check | State | Detail |
 |---|---|---|
 | TRUSTED | DOWN | url.txt advertises DEAD url https://jun-march-hardcover-rate.trycloudflare.com (ping=0) |
-| WORKER | DOWN | worker.py not running |
+| WORKER | OK | pid 24252 |
 | ADB | DOWN | no adb device |
-| REPO | DOWN | no successful push in 463 min (remote ref stale) |
+| REPO | OK | clean, pushed 2 min ago |
 
 _Auto-written by push_watch.py. Cleared on recovery._
