@@ -1,10 +1,10 @@
-# ⚠ ALERT — 2026-12-26 02:51:13
+# ⚠ ALERT — 2026-12-26 02:54:19
 
 | Check | State | Detail |
 |---|---|---|
-| TRUSTED | DOWN | url.txt advertises DEAD url https://capable-mini-right-evans.trycloudflare.com (ping=0) |
-| WORKER | DOWN | worker.py not running |
+| TRUSTED | OK | url.txt -> https://sort-twins-notification-implementing.trycloudflare.com (live, via api) |
+| WORKER | OK | pid 17071 |
 | ADB | DOWN | no adb device |
-| REPO | DOWN | no successful push in 380 min (remote ref stale) |
+| REPO | OK | clean, pushed 1 min ago |
 
 _Auto-written by push_watch.py. Cleared on recovery._
