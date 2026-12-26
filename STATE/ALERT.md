@@ -1,10 +1,10 @@
-# ⚠ ALERT — 2026-12-26 14:03:28
+# ⚠ ALERT — 2026-12-26 20:34:15
 
 | Check | State | Detail |
 |---|---|---|
-| TRUSTED | OK | url.txt -> https://quotations-convert-invited-houston.trycloudflare.com (live, via api) |
-| WORKER | OK | pid 21598 |
+| TRUSTED | DOWN | url.txt advertises DEAD url https://quotations-convert-invited-houston.trycloudflare.com (ping=0) |
+| WORKER | DOWN | worker.py not running |
 | ADB | DOWN | no adb device |
-| REPO | OK | clean, pushed 2 min ago |
+| REPO | DOWN | no successful push in 389 min (remote ref stale) |
 
 _Auto-written by push_watch.py. Cleared on recovery._
