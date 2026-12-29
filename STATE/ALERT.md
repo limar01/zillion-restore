@@ -1,10 +1,10 @@
-# ⚠ ALERT — 2026-12-29 12:27:04
+# ⚠ ALERT — 2026-12-29 20:10:09
 
 | Check | State | Detail |
 |---|---|---|
-| TRUSTED | OK | url.txt -> https://intermediate-environments-subscription-calendars.trycloudflare.com (live, via api) |
-| WORKER | OK | pid 30743 |
+| TRUSTED | DOWN | url.txt advertises DEAD url https://intermediate-environments-subscription-calendars.trycloudflare.com (ping=0) |
+| WORKER | DOWN | worker.py not running |
 | ADB | DOWN | no adb device |
-| REPO | OK | clean, pushed 2 min ago |
+| REPO | DOWN | no successful push in 461 min (remote ref stale) |
 
 _Auto-written by push_watch.py. Cleared on recovery._
