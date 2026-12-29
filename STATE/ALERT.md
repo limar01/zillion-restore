@@ -1,10 +1,10 @@
-# ⚠ ALERT — 2026-12-29 20:10:09
+# ⚠ ALERT — 2026-12-29 20:13:13
 
 | Check | State | Detail |
 |---|---|---|
-| TRUSTED | DOWN | url.txt advertises DEAD url https://intermediate-environments-subscription-calendars.trycloudflare.com (ping=0) |
-| WORKER | DOWN | worker.py not running |
+| TRUSTED | OK | url.txt -> https://notifications-dental-loan-property.trycloudflare.com (live, via api) |
+| WORKER | OK | pid 17112 |
 | ADB | DOWN | no adb device |
-| REPO | DOWN | no successful push in 461 min (remote ref stale) |
+| REPO | OK | clean, pushed 1 min ago |
 
 _Auto-written by push_watch.py. Cleared on recovery._
