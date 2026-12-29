@@ -4,13 +4,13 @@
 > Read this FIRST on restore (see READ MAP), then continue the last task. Snapshot is scrubbed: no keys, no passphrase.
 > **Redacted for the public repo:** LAN addresses and commit subjects removed.
 
-**Snapshot:** 2026-12-29 20:24:30 · **lane:** phone · **host:** SM-G975F / Android 16 · **uptime:** up 19 minutes
+**Snapshot:** 2026-12-30 02:28:00 · **lane:** phone · **host:** SM-G975F / Android 16 · **uptime:** up 4 minutes
 
 ## Component state
 | Component | State |
 |---|---|
 | Tunnel | DOWN — `-` (via none) |
-| Bridge Worker | LIVE (pid 17112) |
+| Bridge Worker | DOWN (pid -) |
 | adb | DOWN — no devices (0 transport(s)) |
 | Deploy keys | zr=OK · ta=OK · shopee=OK |
 
